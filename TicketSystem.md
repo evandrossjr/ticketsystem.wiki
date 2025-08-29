@@ -26,7 +26,7 @@ Aqui está um diagrama de alto nível da arquitetura do sistema:
 
 Siga estes passos para rodar a aplicação localmente:
 
-1.  **Pré-requisitos:** Certifique-se de ter o [JDK 17](https://www.oracle.com/java/technologies/downloads/) e o [Maven](https://maven.apache.org/download.cgi) instalados.
+1.  **Pré-requisitos:** Certifique-se de ter o [JDK 21](https://www.oracle.com/java/technologies/downloads/) e o [Maven](https://maven.apache.org/download.cgi) instalados.
 2.  **Clone o Repositório:**
     ```bash
     git clone [https://github.com/seu-usuario/ticketsystem.git](https://github.com/seu-usuario/ticketsystem.git)
